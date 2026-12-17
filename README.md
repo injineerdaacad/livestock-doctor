@@ -105,3 +105,7 @@ purposes — swap in a real directory before using this with actual herders.
 - Attach a photo of a goat with facial scabs, no text needed → correctly identifies
   Contagious Ecthyma (Orf) from the visible lesions
 - Follow up with a region name (e.g. "Banaadir") to get a real vet contact for urgent cases
+
+## Who built it
+
+Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
