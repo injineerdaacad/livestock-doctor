@@ -108,4 +108,4 @@ purposes — swap in a real directory before using this with actual herders.
 
 ## Who built it
 
-Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
+Built by [Mohamed Ahmed Yusuf](https://injineerdaacad.dev).
